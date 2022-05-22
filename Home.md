@@ -1,6 +1,6 @@
 # PROJECT MANAGEMENT
 ## WELCOME TO GROUP D2
-## MENTOR : VIJAY RAYAR
+## MENTOR :Prof.Vijay Rayar
 ### DETAILS OF THE MEMBERS OF GROUP D2 ARE :
 |**SL NO.**|**NAME**|**HOBBIES**|**ADDRESS**|**PHOTO**|
 |------|----|-------|-------|-----|
