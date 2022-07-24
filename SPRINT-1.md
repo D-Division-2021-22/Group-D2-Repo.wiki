@@ -12,7 +12,9 @@
 Mass=M=density * volume
 ### For metal(steel): 
 M=1.66*7.8
-m=12.95kg.
+***
+
+M=12.95kg.
 ### For wood:
 M=1.66 * 1.2
 M=2kg.
