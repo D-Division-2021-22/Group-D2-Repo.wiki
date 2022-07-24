@@ -7,4 +7,5 @@
 ![Screenshot (32)](https://user-images.githubusercontent.com/105410071/180639554-3fda44ea-77bd-4da3-a265-eb4c7a34280e.png)
 
 # VOLUME AND MASS -
+ Total volume of the model is =1.66m^3
 
