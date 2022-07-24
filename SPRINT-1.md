@@ -1,0 +1,10 @@
+# VIRTUAL IMPLEMENTATION (3D MODEL) -
+### Casing -
+![Screenshot (33)](https://user-images.githubusercontent.com/105410071/180639526-248fa5cb-05c3-4d2e-9119-bf3c0c9d4ffd.png)
+
+### Inside Mechanism -
+![Screenshot (31)](https://user-images.githubusercontent.com/105410071/180639547-d385399a-6105-4bdf-97a6-817e7352ad2d.png)
+![Screenshot (32)](https://user-images.githubusercontent.com/105410071/180639554-3fda44ea-77bd-4da3-a265-eb4c7a34280e.png)
+
+# VOLUME AND MASS -
+
