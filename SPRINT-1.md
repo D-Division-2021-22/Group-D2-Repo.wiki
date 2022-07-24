@@ -8,13 +8,12 @@
 
 # VOLUME AND MASS -
  Total volume of the model is =1.66m^3.
-
-##mass calculation:
-###For metal(steel): 
+## mass calculation:
+### For metal(steel): 
   mass=density*volume
    mass=m=1.66*7.8
    m=12.95kg.
 
-###For wood:
+### For wood:
   
 
