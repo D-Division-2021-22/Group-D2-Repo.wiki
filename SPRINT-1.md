@@ -10,10 +10,16 @@
  Total volume of the model is =1.66m^3.
 ## mass calculation:
 ### For metal(steel): 
-mass=density * volume|
-   mass=m=1.66*7.8
-   m=12.95kg.
-
+mass=density * volume
+mass=m=1.66*7.8
+m=12.95kg.
 ### For wood:
+M=1.66 * 1.2
+M=2kg.
+### For acrylic:
+M=1.66 * 1.19
+M=2kg
+
+
   
 
