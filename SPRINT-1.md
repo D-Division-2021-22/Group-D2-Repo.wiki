@@ -19,6 +19,16 @@ Mass=M=density * volume*
 ### For acrylic:
 * M=1.66 * 1.19
 * M=2kg
+### Force:  
+F=2*0.8=1.6Kg
+
+### Torque: 
+T=1.6*2*1.2
+=3.84
+
+-> Motor Required is of 60 rpm
+-> Adaptor required is of 12V
+
 
 
   
