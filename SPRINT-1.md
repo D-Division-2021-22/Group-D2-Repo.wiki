@@ -27,6 +27,7 @@ T=1.6*2*1.2
 =3.84
 
 -> Motor Required is of 60 rpm
+
 -> Adaptor required is of 12V
 
 
