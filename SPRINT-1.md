@@ -5,6 +5,7 @@
 ### Inside Mechanism -
 ![Screenshot (31)](https://user-images.githubusercontent.com/105410071/180639547-d385399a-6105-4bdf-97a6-817e7352ad2d.png)
 ![Screenshot (32)](https://user-images.githubusercontent.com/105410071/180639554-3fda44ea-77bd-4da3-a265-eb4c7a34280e.png)
+![Screenshot (35)](https://user-images.githubusercontent.com/105410071/182113413-5ed02d1a-98d9-48d1-8310-d204508a720c.png)
 
 # VOLUME AND MASS -
  Total volume of the model is =1.66m^3.
@@ -26,9 +27,10 @@ F=2*0.8=1.6Kg
 T=1.6*2*1.2
 =3.84
 
--> Motor Required is of 60 rpm
+-> Motor Required is of 3.5 rpm
 
 -> Adaptor required is of 12V
+
 
 
 
