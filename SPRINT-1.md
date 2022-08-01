@@ -27,7 +27,8 @@ F=2*0.8=1.6Kg
 T=1.6*2*1.2
 =3.84
 
--> Motor Required is of 3.5 rpm
+-> Motor Required according to the calculation is of 45 rpm
+-> but according to our requirement we are selecting a motor of 10 rpm.
 
 -> Adaptor required is of 12V
 
