@@ -1,11 +1,8 @@
 # VIRTUAL IMPLEMENTATION (3D MODEL) -
-### Casing -
-![Screenshot (33)](https://user-images.githubusercontent.com/105410071/180639526-248fa5cb-05c3-4d2e-9119-bf3c0c9d4ffd.png)
+![Screenshot (37)](https://user-images.githubusercontent.com/105410071/182752001-6ba1263f-3db2-4400-9c7b-be2019bdbf63.png)
 
-### Inside Mechanism -
-![Screenshot (31)](https://user-images.githubusercontent.com/105410071/180639547-d385399a-6105-4bdf-97a6-817e7352ad2d.png)
-![Screenshot (32)](https://user-images.githubusercontent.com/105410071/180639554-3fda44ea-77bd-4da3-a265-eb4c7a34280e.png)
-![Screenshot (35)](https://user-images.githubusercontent.com/105410071/182113413-5ed02d1a-98d9-48d1-8310-d204508a720c.png)
+![Screenshot (36)](https://user-images.githubusercontent.com/105410071/182751944-b95c17de-e66a-4b39-a52d-31bc60a77b0f.png)
+
 
 # VOLUME AND MASS -
  Total volume of the model is =1.66m^3.
