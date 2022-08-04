@@ -21,7 +21,7 @@ Mass=M=density * volume*
 M=0.125 grams 
 
 ### Force:  
-f=0.4 * 0.125   (0.4 is the coefficient of friction for steel and iron)
+frictional force=0.4 * 0.125   (0.4 is the coefficient of friction for steel and iron)
  = 0.05kg
 
 F=f + m
@@ -31,8 +31,8 @@ F=f + m
  =0.175Kg
 
 ### Torque: 
-T=0.05 * 0.95 * 1.2     (1.2 is factor of safety)
-=0.057 Kg-cm
+T=0.175 * 0.95 * 1.2     (1.2 is factor of safety)
+=0.199 Kg-cm
 
 -> Motor Required according to the calculation is of 1000 rpm
 -> but according to our requirement we are selecting a motor of 10 rpm.
