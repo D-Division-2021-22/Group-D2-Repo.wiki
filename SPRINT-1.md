@@ -28,6 +28,12 @@ T=1.6*2*1.2
 -> but according to our requirement we are selecting a motor of 10 rpm.
 
 -> Adaptor required is of 12V
+-> Servo motor current is of 650ma
+-> DC motor current is of 300ma
+(2*650+300)*1.5=2400ma
+->current through aurdino is 200ma
+->current through Led is 100ma
+->the total current is 3Amp
 
 
 
