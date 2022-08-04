@@ -17,23 +17,43 @@ Mass=M=density * volume*
 ### For acrylic:
 * M=1.66 * 1.19
 * M=2kg
+### Mass of Roller : 
+M=0.125 grams 
+
 ### Force:  
-F=2*0.8=1.6Kg
+F=0.4*0.125   (0.4 is the coefficient of friction for steel and iron)
+ = 0.05kg
 
 ### Torque: 
-T=1.6*2*1.2
-=3.84
+T=0.05*0.95*1.2     (1.2 is factor of safety)
+=0.057 Kg-cm
 
--> Motor Required according to the calculation is of 45 rpm
+-> Motor Required according to the calculation is of 1000 rpm
 -> but according to our requirement we are selecting a motor of 10 rpm.
 
--> Adaptor required is of 12V
--> Servo motor current is of 650ma
--> DC motor current is of 300ma
-(2*650+300)*1.5=2400ma
-->current through aurdino is 200ma
-->current through Led is 100ma
-->the total current is 3Amp
+### Adaptor selection
+
+## for actuators : 
+
+-> Servo motor current is of 650mA
+
+-> DC motor current is of 300mA
+
+-> Total current is (2*650+300)*1.5=2400mA
+
+____ ADAPTOR NEEDED FOR ACTUATORE IS 12 V AND 2.5 AMPS ____
+
+## for sensors :
+
+->current through arduino is 200mA
+
+->current through Lcd is 200mA
+
+->current through IR sensor is 200mA
+
+-> Total current is (2*200+200+200)*1.5=1200mA
+
+____ ADAPTOR NEEDED FOR ACTUATORE IS 5 V AND 1.5 AMPS ____
 
 
 
