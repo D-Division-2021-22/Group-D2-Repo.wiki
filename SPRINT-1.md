@@ -21,7 +21,7 @@ Mass=M=density * volume*
 M=0.125 grams 
 
 ### Force:  
-frictional force=0.4 * 0.125   (0.4 is the coefficient of friction for steel and iron)
+frictional force=0.47 * 0.125   (0.47 is the coefficient of friction for steel and iron)
  = 0.05kg
 
 F=f + m
