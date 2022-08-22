@@ -53,8 +53,6 @@ ____ ADAPTOR NEEDED FOR ACTUATORE IS 12 V AND 2.5 AMPS ____
 
 ->current through arduino is 200mA
 
-->current through Lcd is 200mA
-
 ->current through IR sensor is 200mA
 
 -> Total current is (2*200+200+200)*1.5=1200mA
