@@ -1,5 +1,7 @@
 # VIRTUAL IMPLEMENTATION (3D MODEL) -
 ![Screenshot (55)](https://user-images.githubusercontent.com/105410071/185954333-2e6cc90d-fc58-43c1-a29e-a63a4b100df1.png)
+PILL DISPENSING - ![Screenshot (53)](https://user-images.githubusercontent.com/105410071/185970221-d332f1a9-3630-47e6-8f0d-c40d2c3574ff.png)
+COTTON DISPENSING - ![Screenshot (54)](https://user-images.githubusercontent.com/105410071/185970950-373bff29-dcf1-48fa-8c85-b331be5e1ff0.png)
 
 
 # VOLUME AND MASS -
