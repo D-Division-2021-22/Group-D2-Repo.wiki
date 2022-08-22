@@ -1,7 +1,5 @@
 # VIRTUAL IMPLEMENTATION (3D MODEL) -
-![Screenshot (37)](https://user-images.githubusercontent.com/105410071/182752001-6ba1263f-3db2-4400-9c7b-be2019bdbf63.png)
-
-![Screenshot (36)](https://user-images.githubusercontent.com/105410071/182751944-b95c17de-e66a-4b39-a52d-31bc60a77b0f.png)
+![Screenshot (55)](https://user-images.githubusercontent.com/105410071/185954333-2e6cc90d-fc58-43c1-a29e-a63a4b100df1.png)
 
 
 # VOLUME AND MASS -
