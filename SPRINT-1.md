@@ -33,11 +33,11 @@ T=0.175 * 0.95 * 1.2     (1.2 is factor of safety)
 =0.199 Kg-cm
 
 -> Motor Required according to the calculation is of 1000 rpm
--> but according to our requirement we are selecting a motor of 10 rpm.
+-> but according to our requirement we are selecting a motor of 60 rpm.
 
-### Adaptor selection
+# Adaptor selection
 
-## for actuators : 
+### for actuators : 
 
 -> Servo motor current is of 650mA
 
@@ -47,7 +47,7 @@ T=0.175 * 0.95 * 1.2     (1.2 is factor of safety)
 
 ____ ADAPTOR NEEDED FOR ACTUATORE IS 12 V AND 2.5 AMPS ____
 
-## for sensors :
+### for sensors :
 
 ->current through arduino is 200mA
 
