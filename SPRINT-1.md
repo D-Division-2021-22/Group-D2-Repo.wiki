@@ -48,7 +48,7 @@ T=0.175 * 0.95 * 1.2     (1.2 is factor of safety)
 
 -> Total current is (2*650+300)*1.5=2400mA
 
-____ ADAPTOR NEEDED FOR ACTUATORE IS 12 V AND 2.5 AMPS ____
+____ ADAPTOR NEEDED FOR ACTUATORS IS 12 V AND 2.5 AMPS ____
 
 ### for sensors :
 
@@ -58,7 +58,7 @@ ____ ADAPTOR NEEDED FOR ACTUATORE IS 12 V AND 2.5 AMPS ____
 
 -> Total current is (2*200+200+200)*1.5=1200mA
 
-____ ADAPTOR NEEDED FOR ACTUATORE IS 5 V AND 1.5 AMPS ____
+____ ADAPTOR NEEDED FOR SENSORS IS 5 V AND 1.5 AMPS ____
 
 
 
